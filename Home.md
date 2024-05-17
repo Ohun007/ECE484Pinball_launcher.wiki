@@ -38,9 +38,10 @@ Underside of the board, showing the mounting of the solenoid
 
 ## Circuit Wiring
 
-The solenoid is controlled by the Arduino through a relay. The relay has GND, 5V, and a signal pin connected to the Arduino. The Arduino is 
-recivces a singal from the launcher button the front, and is capable of reciving input from the play field. When the Ardinuno receives a signal, it
-sends the relay a signal chaning the normally open to closed completing the cirucit. The solenoid is wired after the relay's normally open connection, and has a diode running reverse across the solenoids connectors to protect the circuit when firing.
+The solenoid is controlled by the Arduino through a relay. The relay has GND, 5V, and a signal pin connected to the Arduino. The Arduino receives a signal from the launcher button to the front, and is capable of receiving input from the playfield. When the Arduino receives a signal, it
+sends the relay a signal changing the normally open to closed, completing the circuit. The solenoid is wired after the relay's normally open connection, and has a diode running reverse across the solenoids connectors to protect the circuit when firing.
 
 
 ![IMG_20240516_131105296](https://github.com/Ohun007/ECE484Pinball_launcher/assets/153228473/00504e72-bdec-4b0e-92a5-bf549a063bfd)
+
+Image of the relay connected to the solenoid and the diode.
