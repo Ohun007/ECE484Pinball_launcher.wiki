@@ -24,6 +24,7 @@ The relay used: SRD-05VDC-SL-C
 The solenoid used: 1568-1579-ND
 
 
+## Solenoid Mounting
 
 The solenoid is mounted to the machine to prevent loss of energy when actuating to ensure maximum transfer of energy to the ball
 ![IMG_20240516_131806796](https://github.com/Ohun007/ECE484Pinball_launcher/assets/153228473/11957cf0-fc37-4995-9282-3bbe3e72e679)
@@ -34,5 +35,12 @@ Image of the top of the board, showing the mounting and alignment of the solenoi
 ![IMG_20240516_131059708](https://github.com/Ohun007/ECE484Pinball_launcher/assets/153228473/5fe238cf-a41e-4960-b39f-7a4db175b52b)
 
 Underside of the board, showing the mounting of the solenoid
+
+## Circuit Wiring
+
+The solenoid is controlled by the Arduino through a relay. The relay has GND, 5V, and a signal pin connected to the Arduino. The Arduino is 
+recivces a singal from the launcher button the front, and is capable of reciving input from the play field. When the Ardinuno receives a signal, it
+sends the relay a signal chaning the normally open to closed completing the cirucit. The solenoid is wired after the relay's normally open connection, and has a diode running reverse across the solenoids connectors to protect the circuit when firing.
+
 
 ![IMG_20240516_131105296](https://github.com/Ohun007/ECE484Pinball_launcher/assets/153228473/00504e72-bdec-4b0e-92a5-bf549a063bfd)
