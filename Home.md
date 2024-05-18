@@ -13,7 +13,7 @@ This project uses a solenoid controlled by an Arduino mega. The button on the ma
 The Arduino is connected to a relay that allows it to control the solenoid, as the solenoid is driven by 36v. The solenoid being driven by the Arduino allows for greater functionality,
 such as multi-ball mode, that can be automatically trigger by playfield conditions.
 
-
+# [Launcher Demo] (https://youtube.com/shorts/ulTyZygVoAk?feature=share)
 # Launcher Construction
 The pinball launcher solenoid is controlled by the Arduino. The Arduino is wired to a simple push button, to receive user input. 
 The Arduino drives the solenoid by toggling a normally closed relay to control the flow of 36v of power. The solenoid is wired on the open side
