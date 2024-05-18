@@ -6,7 +6,7 @@ and by Arduino to add multiple balls. The launcher's button will charge the capa
 at set power when multi-ball mode is activated. The ball will be moved into the rails or coil by a server controlled by the Arduino. Depending on development, there
 will be a feed mechanism for multiple balls to be launched in a single game.
 
-# ECE484Pinball_launcher
+### ECE484Pinball_launcher
 
 This repository holds the code for our ECE484 Pinball machine's launch control.
 This project uses a solenoid controlled by an Arduino mega. The button on the machine is software debounced and is an active high button that sends a signal to the Arduino.
